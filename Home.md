@@ -2,8 +2,8 @@
 
 <br>
 
-#### To build ISOFIT, please review the build documentation
+**To build ISOFIT, please review the build documentation**
 
 <br>
 
-#### To use ISOFIT, please review the [usage documentation](https://github.com/GSFC-618/isofit_smce/wiki/Usage-Documentation)
+**To use ISOFIT, please review the [usage documentation](https://github.com/GSFC-618/isofit_smce/wiki/Usage-Documentation)**
