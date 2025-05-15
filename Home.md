@@ -1,1 +1,3 @@
 Welcome to the isofit_smce wiki!
+
+Please review the documentation https://github.com/GSFC-618/isofit_smce/wiki/Documentation
