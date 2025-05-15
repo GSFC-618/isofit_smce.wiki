@@ -14,3 +14,32 @@ This will launch the ISOFIT instance in the Hub environment
 
 Note: The environment make take a few minutes to fully load.
 
+<br>
+
+Once loaded you will see the main Launcher, which will look something like this:
+
+![Screenshot 2025-05-15 at 10 29 34 AM](https://github.com/user-attachments/assets/4ed198e9-f4d5-4b10-b782-6b499636c117)
+
+<br>
+
+If this is your first time logging into the ISOFIT instance, you will need to first setup the ISOFIT inputs. You can do this by running the provided helper script ```dl_isofit_data.sh``` located in ```/opt/scripts```
+
+Open a terminal in the launcher and type:
+```bash /opt/scripts/dl_isofit_data.sh```
+
+This will download the ISOFIT input datasets and examples:
+
+![Screenshot 2025-05-15 at 10 32 34 AM](https://github.com/user-attachments/assets/392f3d93-a173-4f18-bd5b-61eb945f957f)
+
+Once finished, you should see the following:
+
+![Screenshot 2025-05-15 at 10 36 55 AM](https://github.com/user-attachments/assets/fa676fc2-8cee-46bf-b47f-e8bb3bfb643a)
+
+First run:
+```eval "$(mamba shell hook --shell bash)"```
+
+Then run:
+```mamba activate isofit```
+
+
+
