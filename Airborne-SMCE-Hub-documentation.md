@@ -41,5 +41,13 @@ First run:
 Then run:
 ```mamba activate isofit```
 
+<br>
 
+At this point you can run an example provided with ISOFIT. For example, at the terminal command line you can run:
+
+```
+bash isofit_data/examples/20151026_SantaMonica/run.sh
+```
+
+within your $HOME directory
 
