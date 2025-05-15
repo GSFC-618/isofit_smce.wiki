@@ -12,3 +12,5 @@ This will launch the ISOFIT instance in the Hub environment
 
 ![Screenshot 2025-05-15 at 10 16 26 AM](https://github.com/user-attachments/assets/98864ebb-1d9e-4718-9f98-835bbf7f3111)
 
+Note: The environment make take a few minutes to fully load.
+
