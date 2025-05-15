@@ -1,4 +1,4 @@
-## Welcome to the isofit_smce wiki!
+### Welcome to the isofit_smce wiki!
 
 <br>
 
