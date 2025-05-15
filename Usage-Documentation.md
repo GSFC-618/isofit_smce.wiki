@@ -4,7 +4,7 @@ Localhost [documentation](https://github.com/GSFC-618/isofit_smce/wiki/Localhost
 
 <br>
 
-Airborne SMCE Hub documentation:
+Airborne SMCE Hub [documentation](https://github.com/GSFC-618/isofit_smce/wiki/Airborne-SMCE-Hub-documentation)
 
 <br>
 
