@@ -7,7 +7,8 @@ This will confirm you can enter the image at the Bash command line. At this stag
 
 <br>
 
-![Screenshot 2025-05-01 at 9 36 07 AM](https://github.com/user-attachments/assets/53f63fb2-371d-41d3-b54f-3431227edb3c)
+<img width="732" height="79" alt="Screenshot 2026-04-15 at 10 33 30 AM" src="https://github.com/user-attachments/assets/ffaf59c7-c490-4461-9fb1-eec781aa44d8" />
+
 
 You will also see the stub for where we will map in the external ISOFT examples and data within the container, located at /isofit_data
 <br>
@@ -18,13 +19,14 @@ You will also see the stub for where we will map in the external ISOFT examples 
 
 <br>
  
-![Screenshot 2025-05-01 at 9 37 43 AM](https://github.com/user-attachments/assets/66bae264-f944-4cc9-9236-37866ac008de)
+
+<img width="912" height="43" alt="Screenshot 2026-04-15 at 10 34 37 AM" src="https://github.com/user-attachments/assets/65502a5d-cda3-4654-a3a3-22b658b64954" />
 
 3) Next you can initialize or check the status of the external ISOFIT data and examples by running
 
 ```
-docker run --rm -it -v ~/Data/isofit_home:/home/mambauser/.isofit \
--v ~/Data/isofit_data_docker:/isofit_data serbinsh/isofit_smce:multiarch_v3.7.5 \
+docker run --rm -it -v /Users/sserbin/scratch/isofit_home:/home/mambauser/.isofit \
+-v /Users/sserbin/scratch/isofit_data_docker:/isofit_data serbinsh/isofit_smce:multiarch_v3.7.5 \
 isofit -b /isofit_data download all
 ```
 
