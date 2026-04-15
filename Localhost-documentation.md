@@ -43,16 +43,16 @@ to map into the empty stub directories within the container
 4) You can then build or check the build of the ISOFIT data and tutorials
 
 ```
-docker run --rm -it -v ~/Data/isofit_home:/home/mambauser/.isofit \
--v ~/Data/isofit_data_docker:/isofit_data serbinsh/isofit_smce:multiarch_v3.7.5 \
+docker run --rm -it -v /Users/sserbin/scratch/isofit_home:/home/mambauser/.isofit \
+-v /Users/sserbin/scratch/isofit_data_docker:/isofit_data serbinsh/isofit_smce:multiarch_v3.7.5 \
 isofit build
 ```
 
 5) Now that you have downloaded the data and built the examples, you can run one of the example scripts, e.g.
 
 ```
-docker run --rm -it --shm-size=16gb -v ~/Data/isofit_home:/home/mambauser/.isofit \
--v ~/Data/isofit_data_docker:/isofit_data serbinsh/isofit_smce:multiarch_v3.7.5 \
+docker run --rm -it --shm-size=16gb -v /Users/sserbin/scratch/isofit_home:/home/mambauser/.isofit \
+-v /Users/sserbin/scratch/isofit_data_docker:/isofit_data serbinsh/isofit_smce:multiarch_v3.7.5 \
 bash /isofit_data/examples/20151026_SantaMonica/run.sh
 ```
   
@@ -66,8 +66,8 @@ e.g.
 To use the provided JupyterHub deployment, you can follow the provided instructions by including your newly created directories on your local host, 
 
 ```
-docker run --rm --shm-size=16gb -p 8888:8888 -v ~/Data/isofit_home:/home/mambauser/.isofit \
--v ~/Data/isofit_data_docker:/isofit_data serbinsh/isofit_smce:multiarch_v3.7.5
+docker run --rm --shm-size=16gb -p 8888:8888 -v /Users/sserbin/scratch/isofit_home:/home/mambauser/.isofit \
+-v /Users/sserbin/scratch/isofit_data_docker:/isofit_data serbinsh/isofit_smce:multiarch_v3.7.5
 ```
 
 After this runs, you can enter into the running container using your browser and navigating to 
