@@ -7,3 +7,6 @@ singularity build isofit_v3.7.5.sif docker://serbinsh/isofit_smce:multiarch_v3.7
 singularity shell --no-home --writable-tmpfs /shared-ebs/software/isofit/isofit_v3.7.5.sif
 
 singularity exec --no-home --writable-tmpfs /shared-ebs/software/isofit/isofit_v3.7.5.sif /bin/bash
+
+
+singularity run --no-home --writable-tmpfs /shared-ebs/software/isofit/isofit_v3.7.5.sif isofit --version
