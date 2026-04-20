@@ -31,6 +31,6 @@ Setting up ISOFIT for use with Singularity
 singularity run --no-home --writable-tmpfs /shared-ebs/software/isofit/isofit_v3.7.5.sif isofit download --help
 
 
-singularity run --no-home --writable-tmpfs -bind /Users/sserbin/scratch/isofit_home:/home/mambauser/.isofit \
--v /Users/sserbin/scratch/isofit_data_docker:/isofit_data serbinsh/isofit_smce:multiarch_v3.7.5 \
-isofit -b /isofit_data download all
+singularity run --no-home --writable-tmpfs --bind /shared-ebs/software/isofit/isofit_home:/home/mambauser/.isofit \
+--bind /shared-ebs/software/isofit/isofit_data:/isofit_data /shared-ebs/software/isofit/isofit_v3.7.5.sif \
+isofit -b /isofit_data download essentials
