@@ -34,3 +34,7 @@ singularity run --no-home --writable-tmpfs /shared-ebs/software/isofit/isofit_v3
 singularity run --no-home --writable-tmpfs --bind /shared-ebs/software/isofit/isofit_home:/home/mambauser/.isofit \
 --bind /shared-ebs/software/isofit/isofit_data:/isofit_data /shared-ebs/software/isofit/isofit_v3.7.5.sif \
 isofit -b /isofit_data download essentials
+
+singularity run --no-home --writable-tmpfs --containall --bind /shared-ebs/software/isofit/isofit_home:/home/mambauser/.isofit \
+--bind /shared-ebs/software/isofit/isofit_data:/isofit_data /shared-ebs/software/isofit/isofit_v3.7.5.sif \
+isofit -b /isofit_data download all
