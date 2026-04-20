@@ -21,3 +21,9 @@ singularity exec --no-home --writable-tmpfs /shared-ebs/software/isofit/isofit_v
 
 
 singularity run --no-home --writable-tmpfs /shared-ebs/software/isofit/isofit_v3.7.5.sif isofit --version
+
+
+
+
+Setting up ISOFIT for use with Singularity
+singularity run --no-home --writable-tmpfs /shared-ebs/software/isofit/isofit_v3.7.5.sif isofit download --help
